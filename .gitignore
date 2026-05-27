@@ -1,0 +1,11 @@
+build/
+lib/
+Novus/
+Nox/
+examples/.novus_editor_cache/
+examples/*.mp4
+*.o
+*.s
+*.exe
+*.core
+.DS_Store
